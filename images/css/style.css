@@ -1,0 +1,588 @@
+
+/* ==========================================
+   EXPLORE NARAN & KAGHAN
+   PROFESSIONAL WEBSITE STYLESHEET
+========================================== */
+
+
+/* 1. COLOUR PALETTE */
+
+:root {
+    --shipmate: #7CA2CA;
+    --salty-ice: #CCE5F8;
+    --new-shoot: #8A9D3F;
+    --fiji-green: #607221;
+    --hawkesbury: #749483;
+    --darkest-forest: #222E0E;
+    --freedom: #3C5C68;
+
+    --white: #FFFFFF;
+    --background: #F3F7F5;
+    --shadow: rgba(34, 46, 14, 0.15);
+}
+
+
+/* 2. UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 3. BODY */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--darkest-forest);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* 4. HEADINGS */
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: 42px;
+    color: var(--white);
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--freedom);
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 21px;
+    color: var(--fiji-green);
+    margin-bottom: 10px;
+}
+
+
+/* 5. HEADER */
+
+header {
+    background: linear-gradient(
+        135deg,
+        var(--freedom),
+        var(--shipmate)
+    );
+
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header p {
+    color: var(--salty-ice);
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+
+/* 6. NAVIGATION */
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--darkest-forest);
+    background-color: var(--salty-ice);
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    background-color: var(--new-shoot);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+
+/* 7. MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+main {
+    flex: 3;
+    min-width: 0;
+}
+
+aside {
+    flex: 1;
+    background-color: var(--salty-ice);
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+
+/* OTHER PAGES */
+
+.page-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+
+/* 8. PAGE TITLE */
+
+#page-title {
+    text-align: center;
+    color: var(--freedom);
+    border-bottom: 3px solid var(--new-shoot);
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+
+/* 9. SECTIONS */
+
+section {
+    background-color: var(--white);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px var(--shadow);
+}
+
+section p {
+    text-align: justify;
+}
+
+
+/* 10. HERO IMAGE */
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    text-align: center;
+    color: var(--freedom);
+    font-style: italic;
+    margin-top: 10px;
+}
+
+
+/* 11. FIVE ATTRACTION IMAGES */
+
+/* Image 1: Saif-ul-Malook */
+
+.image-1 {
+    width: 600px;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* Image 2: Babusar Top */
+
+.image-2 {
+    width: 600px;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* Image 3: Lulusar Lake */
+
+.image-3 {
+    width: 600px;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* Image 4: Naran Valley */
+
+.image-4 {
+    width: 600px;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* Image 5: Babusar Top */
+.image-5 {
+    
+}
+
+/* IMAGE HOVER EFFECT */
+
+.image-1:hover,
+.image-2:hover,
+.image-3:hover,
+.image-4:hover,
+.image-5:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
+
+
+/* 12. ATTRACTION CARDS */
+
+.card {
+    background-color: var(--white);
+    padding: 20px;
+    margin: 25px 0;
+    border: 1px solid var(--shipmate);
+    border-radius: 16px;
+    box-shadow: 0 5px 15px var(--shadow);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--new-shoot);
+    box-shadow: 0 9px 20px var(--shadow);
+}
+
+.card p {
+    color: var(--freedom);
+}
+
+
+/* 13. QUICK FACTS */
+
+aside h2 {
+    border-bottom: 2px solid var(--new-shoot);
+    padding-bottom: 10px;
+}
+
+aside dt {
+    font-weight: bold;
+    color: var(--fiji-green);
+    margin-top: 12px;
+}
+
+aside dd {
+    margin-left: 10px;
+    color: var(--freedom);
+}
+
+
+/* 14. LISTS */
+
+ul, ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* 15. FAQ */
+
+details {
+    background-color: var(--salty-ice);
+    padding: 16px;
+    margin: 12px 0;
+    border-left: 5px solid var(--new-shoot);
+    border-radius: 10px;
+}
+
+summary {
+    color: var(--freedom);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 10px;
+}
+
+
+/* 16. LINKS */
+
+a {
+    color: var(--freedom);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--new-shoot);
+}
+
+
+/* 17. TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 22px 0;
+    background-color: var(--white);
+}
+
+caption {
+    color: var(--freedom);
+    font-weight: bold;
+    font-size: 19px;
+    padding: 14px;
+}
+
+th {
+    background-color: var(--freedom);
+    color: var(--white);
+}
+
+th, td {
+    border: 1px solid var(--shipmate);
+    padding: 13px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--salty-ice);
+}
+
+tbody tr:hover {
+    background-color: #E1EBD3;
+}
+
+tfoot {
+    background-color: var(--new-shoot);
+    color: var(--white);
+    font-weight: bold;
+}
+
+
+/* 18. FORMS */
+
+form {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px var(--shadow);
+}
+
+fieldset {
+    border: 2px solid var(--shipmate);
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+legend {
+    color: var(--freedom);
+    font-weight: bold;
+    padding: 5px 12px;
+}
+
+label {
+    display: block;
+    color: var(--darkest-forest);
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]),
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border: 1px solid var(--shipmate);
+    border-radius: 8px;
+    background-color: var(--background);
+    font-size: 16px;
+    font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--new-shoot);
+    margin-right: 7px;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: var(--fiji-green);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid var(--new-shoot);
+    box-shadow: 0 0 6px var(--shipmate);
+}
+
+
+/* 19. BUTTONS */
+
+button {
+    background-color: var(--fiji-green);
+    color: var(--white);
+    padding: 13px 28px;
+    border: none;
+    border-radius: 25px;
+    margin: 8px 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--shipmate);
+    color: var(--darkest-forest);
+    transform: translateY(-3px);
+}
+
+
+/* 20. GENERAL IMAGES */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* 21. FOOTER */
+
+footer {
+    background-color: var(--darkest-forest);
+    color: var(--salty-ice);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: var(--shipmate);
+}
+
+footer a:hover {
+    color: var(--new-shoot);
+}
+
+address {
+    font-style: normal;
+}
+
+
+/* 22. CSS UNITS */
+
+.container {
+    border-radius: 10px;
+}
+
+section {
+    padding: 1.5rem;
+}
+
+caption {
+    letter-spacing: 0.05em;
+}
+
+main {
+    width: 75%;
+}
+
+
+/* 23. SPECIFICITY DEMONSTRATION */
+
+p {
+    color: var(--freedom);
+}
+
+.note {
+    color: var(--new-shoot);
+}
+
+#special {
+    color: var(--darkest-forest);
+}
+
+
+/* 24. RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    main, aside {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header nav a {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .image-1,
+    .image-2,
+    .image-3,
+    .image-4,
+    .image-5 {
+        width: 100%;
+        height: 250px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
